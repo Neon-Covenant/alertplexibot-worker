@@ -1,5 +1,6 @@
 name = "alertplexibot-worker"
 main = "src/index.js"
+<<<<<<< HEAD
 compatibility_date = "2025-08-06"
 
 kv_namespaces = [
@@ -18,3 +19,9 @@ ADMIN_CHAT_ID = "6496564814"
 
 [triggers]
 routes = ["alertplexibot.neoncovenant.com/*"]
+=======
+compatibility_date = "2025-08-01"
+usage_model = "bundled"
+type = "javascript"
+workers_dev = true
+>>>>>>> a52bd76 (Initial commit with full auto-generated AlertPlexiBot worker)

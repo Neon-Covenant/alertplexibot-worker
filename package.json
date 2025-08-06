@@ -1,0 +1,9 @@
+{
+  "name": "alertplexibot-worker",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "telegraf": "^4.12.2"
+  }
+}
