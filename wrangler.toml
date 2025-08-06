@@ -1,0 +1,20 @@
+name = "alertplexibot-worker"
+main = "src/index.js"
+compatibility_date = "2025-08-06"
+
+kv_namespaces = [
+  { binding = "ALERTS_KV", id = "" },
+  { binding = "LINKED_CHATS_KV", id = "" }
+]
+
+r2_buckets = [
+  { binding = "ALERTS_MEDIA", bucket_name = "" }
+]
+
+[vars]
+BOT_TOKEN = "7252972340:AAFysekTZuuhAVL9pLKTTWWyfAaIBQeZUrg"
+WEBHOOK_SECRET = "a82f13efb6d84763bd69b6e3e8b6a4e1"
+ADMIN_CHAT_ID = "6496564814"
+
+[triggers]
+routes = ["alertplexibot.neoncovenant.com/*"]
